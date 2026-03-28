@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228380547879",
+    "project_id": "ithub-d5f0e",
+    "storage_bucket": "ithub-d5f0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228380547879:android:1adcc917243d3a11fc2702",
+        "android_client_info": {
+          "package_name": "org.ithub.ithub_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgkC3zEAMCc37oEqksyr2NGJMgoJfzOrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
